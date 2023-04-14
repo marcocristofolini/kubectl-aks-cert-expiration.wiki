@@ -1,5 +1,3 @@
-## Usage
-
 To use the kubectl-aks-cert-expiration plugin, run the following command:
 
 ```
